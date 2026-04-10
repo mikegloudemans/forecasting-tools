@@ -386,13 +386,6 @@ class GeneralLlm(
                 seen.add(url)
                 unique_urls.append(url)
 
-        num_unique = len(unique_urls)
-        num_total = len(all_urls)
-        if num_total != num_unique and num_total != num_unique * 2:
-            raise ValueError(
-                f"Expected annotations to contain each URL once or twice, "
-                f"but got {num_total} total URLs and {num_unique} unique URLs"
-            )
         return unique_urls
 
     def _normalize_response(
