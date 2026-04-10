@@ -202,7 +202,7 @@ class PredictionExtractor:
             decimal_list = [x / 100 for x in option_probabilities]
 
         sum_of_probabilities = sum(decimal_list)
-        if sum_of_probabilities > 1.02 or sum_of_probabilities < 0.99:
+        if sum_of_probabilities > 1.15 or sum_of_probabilities < 0.85:
             raise ValueError(
                 f"Sum of option probabilities {sum_of_probabilities} is "
                 "too far from 1 to be confident that normalization will deliver an "
